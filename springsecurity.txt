@@ -75,3 +75,37 @@ OAuth consent screen
 How does SecurityFilterChain work?
 
 Implementing Form Login (SecurityConfig)
+
+OAuth 2.0 Client (Google, Github and others)
+OAuth 2.0 Resource Server (REST API/JWT Token)
+OAuth 2.0 Authorization Server (responsible for authenticating the resource owner (typically an end-user) and issuing access tokens to authorized clients)
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+application.yml or application.properties
+Dosya türüne göre doğru formatı kullanmalısınız.
+
+application.properties
+spring.security.oauth2.client.registration.google.client-id=
+spring.security.oauth2.client.registration.google.client-secret=
+spring.security.oauth2.client.registration.google.scope=openid, profile, email
+
+client-id nedir?
+Uygulamanızı Google'a tanıtır.
+Giriş isteğinin hangi uygulamadan geldiğini belirtir.
+client-secret nedir?
+client-secret bir şifredir; uygulamanın size ait oldugunu Google'a kanıtlayan gizli güvenlik anahtarıdır.
+scope ? kullanıcıdan hangi bilgilere erişim istendiğini belirler.
+
+Google Cloud Console'dan bilgi alma adımları nelerdir❓
+1) Google Cloud Console -> New project
+2) APIs & Services -> OAuth consent screen -> "External"
+3) APIs & Services -> Credentials -> Create credentials -> OAuth Client ID
+4) Application type -> web application -> Authorized redirect URIs
+5) copy -> client id and client secret
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+OAuth 2.0 ve OpenID Connect (OIDC) arasındaki fark nedir?
+OAuth 2.0 (Authorization) kullanıcının neye erişim izni olduğunu belirler (örneğin Google Drive dosyalarına erişim). Kimlik doğrulama protokolü değildir.
+OpenID Connect / OIDC (Authentication) OAuth 2.0 üzerine kurulu kimlik katmanıdır; kullanıcının kim olduğunu doğrular. 
+openid scope'u ile birlikte JWT formatında bir ID Token döndürür.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+Access Token 
+Refresh Token
