@@ -1,0 +1,8 @@
+JPA (Java Persistence API) is used for working with data on Java applications.
+In some articles it's called as Jakarta Persistence.
+JPA maps Java classes to database tables.
+Instead of writing complex SQL queries, it manages to work with APIs.
+
+JPA verilerle çalışmak için kullanılan API`dır. 
+Artık birçok makalelerde Jakarta Persistence olarak geçiyor.
+CRUD işlemlerini kolaylaştırır.
