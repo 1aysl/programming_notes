@@ -15,3 +15,9 @@ Hibernate ORM Java sınıflarını veritabanı tablolarına eşleyen temel küt�
 @ManyToMany
 N+1 query problem
 StackOverflowError
+
+Spring Actuator ?
+Health, performance, and potential issues are essential when managing an application.
+Similarly, monitoring an application helps you catch issues early.
+And Spring Boot Actuator makes this monitoring straightforward.
+Actuator offers insights into metrics like memory usage, uptime and database connections, giving a real-time view of your application's status.
