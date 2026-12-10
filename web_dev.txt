@@ -305,3 +305,15 @@ Links in HATEOS responses
   Action
   Transition
   Collection
+-----------------------------------------------------------------------------------------------------------------
+volatile keyword-> multithreading ortamlarda değişkenlerin bellek görünürlüğünü (memory visibility) garanti altına alır.
+private volatile boolean running=true;
+🧩visibility
+🧩ordering
+Değişken üzerinde tüm okuma ve yazma işlemleri CPU önbelleği yerine doğrudan ana bellek (RAM) üzerinden yapılır.
+Bir thread değeri güncellediğinde, diger tüm thread'ler anında en güncel değeri görür.
+JIT (Just-In-Time) veya CPU`nun kodu daha hızlı çalıştırmak için birbiriyle doğrudan bağlantısız 
+görünen kod satırlarının çalışma sırasını kendi kendine çalıştırmasıdır.
+Tek bir thread çalıştığı zaman hiçbir sorun çıkarmaz.
+Ancak birden fazla Thread aynı anda çalışıyorsa, ciddi mantık hatalarına yol açar.
+Volatile bu yer değiştermeyi yasaklayan bir "bariyer" görevi görür.
