@@ -6,3 +6,12 @@ Instead of writing complex SQL queries, it manages to work with APIs.
 JPA verilerle çalışmak için kullanılan API`dır. 
 Artık birçok makalelerde Jakarta Persistence olarak geçiyor.
 CRUD işlemlerini kolaylaştırır.
+Hibernate JPA kütüphanesidir.
+ORM (Object Relational Mapping)
+Hibernate ORM Java sınıflarını veritabanı tablolarına eşleyen temel kütüphanedir.
+@OneToOne
+@OneToMany
+@ManyToOne
+@ManyToMany
+N+1 query problem
+StackOverflowError
