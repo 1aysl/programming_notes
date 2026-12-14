@@ -47,3 +47,30 @@ Imagine this, you've set up a physical store from stratch. You've carefully arra
 Introduction Restful services. 
 Think of Restful services like ordering food at a restaurant. Each resource is represented in a format like JSON, XML, or HTML.
 A resource can have multiple representations, such as JSON, XML, or HTML. 
+Restful services follow stateless communication.
+
+🧡Introduction to Postman
+The purpose of Postman to send HTTP requests and endpoints.
+
+Creating Restful endpoints
+
+Handling HTTP methods.
+When a user checks a friend's profile, a GET request retrieves the data.
+When a user want to update their bio, a PUT request makes changes.
+Adding a new post? That's where POST comes in.
+And if they decide to delete their account, a DELETE request safely removes it.
+
+Handling HTTP methods in Restful services.
+In Restful services, HTTP methods enable a client to interact with resources through 4 core operations.
+Create
+Read
+Update
+Delete
+In a typical Spring Boot application, the service layer manages business logic, while the controller layer is focused solely on handling HTTP requests and responses.
+Separating these responsibilities keeps the code clean and makes the API easy to work with.
+@RestController annotation identifies the class as a rest controller, meaning it will handle http requests and send JSON responses.
+
+Error handling❓
+Clients might send requests with problems, like missing information or incorrect formats.
+By implementing effective error handling, you provide clear feedback, keeping your service reliable and easy to use.
+Let's set up a global error handler using at controller advice and custom exceptions.
