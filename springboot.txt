@@ -21,3 +21,29 @@ Health, performance, and potential issues are essential when managing an applica
 Similarly, monitoring an application helps you catch issues early.
 And Spring Boot Actuator makes this monitoring straightforward.
 Actuator offers insights into metrics like memory usage, uptime and database connections, giving a real-time view of your application's status.
+To start monitoring with Spring Boot actuator, begin by adding its dependency to your pom.xml file.
+Step 2, update your 'application.properties' file.
+management.endpoints.web.exposure.include=health, info, metrics, env
+/actuator/health: provides a health status of your application
+provides a quick snapshot of your application's current health.
+For instance, in an e-commerce app, if the database connection is lost, this endpoint will report the system as DOWN.
+This output is useful for automated health checks and can integrate with monitoring tools like Prometheus or Grafana.
+With this, you'll be alerted when there's an issue with your application.
+
+/actuator/info: displays basic application information
+Provides general information about your application, such as version number or custom info (e.g., last deployment date)
+
+/actuator/metrics: shows application performance metrics
+Provides detailed performance data, such as memory usage and HTTP request timings.
+For an e-commerce site, this can be especially helpful to monitor how long customers wait during checkout or product viewing.
+
+/actuator/env: displays environment properties
+Displays environment properties like system properties and configuration settings your application is using.
+For instance, you can verify which database configuration is active.
+
+Building and deploying the application.
+Imagine this, you've set up a physical store from stratch. You've carefully arranged the products and set up a smooth checkout process. And now it's time to open those doors to your customers. In the same way, in Spring Boot.
+
+Introduction Restful services. 
+Think of Restful services like ordering food at a restaurant. Each resource is represented in a format like JSON, XML, or HTML.
+A resource can have multiple representations, such as JSON, XML, or HTML. 
