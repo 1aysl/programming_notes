@@ -305,7 +305,7 @@ Links in HATEOS responses
   Action
   Transition
   Collection
------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------------------
 volatile keyword-> multithreading ortamlarda değişkenlerin bellek görünürlüğünü (memory visibility) garanti altına alır.
 private volatile boolean running=true;
 🧩visibility
@@ -317,3 +317,32 @@ görünen kod satırlarının çalışma sırasını kendi kendine çalıştırm
 Tek bir thread çalıştığı zaman hiçbir sorun çıkarmaz.
 Ancak birden fazla Thread aynı anda çalışıyorsa, ciddi mantık hatalarına yol açar.
 Volatile bu yer değiştermeyi yasaklayan bir "bariyer" görevi görür.
+Yeni tətbiqlərin hazırlanması və mövcud layihələrə dəyişikliklərin edilməsi
+Oxunabilən və test edilə bilən kod yazmaq
+Mövcud kodu nəzərdən keçirmək və onun təkmilləşdirilməsində iştirak etmək
+C# və ASP.NET (MVC, API və ConsoleApp)
+OOP və SOLID principles
+Oracle, PostgreSQL
+Clean code principles
+JavaScript
+python.org
+add python.exe to PATH
+python --version
+vs code, atom, sublime
+pycharm
+app.py
+print("hello world")
+print("*" * 10)
+linting
+what does linter do?
+RestAPI (JSON or XML) & GraphQL & gRPC
+RestAPI (Representational State Transfer) -> GET, POST, PUT, DELETE -> loose coupling
+Client-server
+Stateless No client information is stored on the server between requests. Each request has all the necessary information to complete it.
+Cachable
+Uniform interface
+URI (Uniform Resource Identifier)
+Layered system
+gRPC(http/2 protocol, protocol buffers)
+gRPC (Remote Procedure Call)
+Local Procedure Call
